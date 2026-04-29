@@ -1,9 +1,17 @@
-# About
-This is the demo site for [Fuwari](https://github.com/saicaca/fuwari).
+---
+title: "About"
+---
 
-::github{repo="saicaca/fuwari"}
+# 김민혁
 
-> ### Sources of images used in this site
-> - [Unsplash](https://unsplash.com/)
-> - [星と少女](https://www.pixiv.net/artworks/108916539) by [Stella](https://www.pixiv.net/users/93273965)
-> - [Rabbit - v1.4 Showcase](https://civitai.com/posts/586908) by [Rabbit_YourMajesty](https://civitai.com/user/Rabbit_YourMajesty)
+보안 공부, CTF, 일상, 취미를 기록하는 개인 블로그입니다.
+
+## 기록하는 것들
+
+- 공부
+- CTF / 워게임 / 연구
+- 일상과 생각
+
+## 블로그를 만든 이유
+
+공부한 것과 지나간 일상을 흘려보내지 않고, 나중에 다시 꺼내볼 수 있게 기록하기 위해 만들었습니다.
